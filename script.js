@@ -47,6 +47,21 @@ const properties = [
   },
 
   {
+    judul: "Bisa dibayar bertahap 10 kali Kavling Siap Bangun 210m² Hanya 1,2 Jt/m di Godean Km 12 View Sawah!",
+    lokasi: "Belakang Perumahan Moyudan Asri, Jl. Godean Km 12, Moyudan, Sleman Yogyakarta",
+    mdpl: "92 - 99",
+    harga: "Rp 1.200.000/m,-",
+    thumbnail: "DL-115.jpg",
+    video: "https://youtu.be/qtwr9B5M2v4",
+    akses: "Jalan lingkungan lebar 5 meter",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Tanah kavling datar siap bangun dengan bentuk melebar ke belakang (ngantong)",
+    prospek: "Sangat cocok untuk hunian pribadi, vila, maupun investasi jangka panjang. Berada di kawasan pengembangan rencana lahan kampus UPN (± 10 hektare lebih) dan pengembangan perumahan baru (± 3 hektare)",
+    point: "Termurah di kelasnya untuk area Sleman, Tersisa 2 unit terakhir dari 5 kavling (Kavling A2 dan A3), Mudah dijangkau dari Kota Jogja melalui Jl. Godean Km 12, Pemandangan langsung ke area persawahan dan Pegunungan Menoreh"
+  },
+
+  {
     judul: "Jual Tanah 1499m² SHM Pekarangan Hanya 250 Juta! Bonus Mata Air Melimpah & View Alam Menoreh",
     lokasi: "Klepuh, Pandanrejo, Kaligesing, Purworejo",
     mdpl: "600 - 683",
