@@ -62,6 +62,21 @@ const properties = [
   },
 
   {
+    judul: "Tanah 2200m² Bisa dibayar bertahap 10 kali View Bukit Menoreh & Kota Jogja Dekat Dreamland Menoreh",
+    lokasi: "Sidomulyo, Kec. Pengasih, Kab. Kulon Progo, D.I. Yogyakarta",
+    mdpl: "300 – 450",
+    harga: "Rp 275.000/m,-",
+    thumbnail: "DL-028.jpg",
+    video: "https://youtu.be/eZ0ApxW5ARs",
+    akses: "Jalan aspal mulus, mobil leluasa simpangan / papasan dua mobil",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Lahan berkontur terasering alami, bagian atas sudah datar sejajar jalan, area bawah siap cut and fill untuk tapak bangunan",
+    prospek: "Sangat potensial untuk kompleks villa premium, resort, restoran / kafe viral dengan cliff/mountain view, glamping, maupun investasi jangka panjang",
+    point: "Berada tepat di jalur wisata utama,1 km ke Embung Kleco, 4 km ke Menoreh Dreamland, 4,5 km ke Ekowisata Sungai Mudal, 5 km ke Hutan Pinus, 5 km ke sentra kuliner Nanggulan (Kopi Ampirono, Dadap Sumilir, Iwak Kalen, Suwantu), serta jalur menuju Waduk Sermo, 10 km ke Rencana Exit Tol Sentolo, 10 km ke Stasiun Wates, 18 km ke Bandara Internasional Yogyakarta, dan 24–25 km ke Pusat Kota Jogja"
+  },
+
+  {
     judul: "Tanah Luas 13.964m² Pekarangan, Harga Mulai 380Jutaan Di Kawasan Ekosistem Wisata & View Kota Jogja!",
     lokasi: "Banjarsari, Kulon Progo Regency, Special Region of Yogyakarta",
     mdpl: "445-462",
