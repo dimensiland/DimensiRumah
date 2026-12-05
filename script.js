@@ -15,6 +15,21 @@ const properties = [
     prospek: "Sangat potensial untuk investasi masa tua/pensiun, aset pangan mandiri yang menghasilkan passive income dari panen buah-buahan, atau dibangun villa/rumah kayu sebagai tempat peristirahatan keluarga",
     point: "Hanya berjarak sekitar 20 menit ke Candi Borobudur, sekitar 10 menit (6 km) ke Sleman, dekat dengan wisata religi Sendangsono (1–2 km), serta dekat dengan wisata spiritual Nyi Ageng Serang. Jarak ke Malioboro sekitar 30–40 menit (± 25 km). Legalitas jalan resmi selebar 3,5 meter sudah sah dikeluarkan di dalam sertifikat pekarangannya"
   },
+
+  {
+    judul: "Jual Tanah 1499m² SHM Pekarangan Hanya 250 Juta! Bonus Mata Air Melimpah & View Alam Menoreh",
+    lokasi: "Klepuh, Pandanrejo, Kaligesing, Purworejo",
+    mdpl: "600 - 683",
+    harga: "Rp 250.000.000  (Net),-",
+    thumbnail: "DL-263.jpg",
+    video: "https://youtu.be/h_s00mNBwUg",
+    akses: "Jalan cor blok (Hanya 300 meter dari jalan raya provinsi Kaligesing - Nanggulan)",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Tanah datar, subur, dengan vegetasi alami (kelapa & bambu petung)",
+    prospek: "Sangat potensial untuk hunian slow living, villa, atau investasi jangka panjang",
+    point: "Lokasi dikepung mata air, suhu sejuk, dan Lokasi strategis dekat wisata Goa Anjani dan Kiskendo, hanya 45 menit menuju pusat Kota Jogja/Malioboro."
+  },
   
   {
     judul: "Tanah Murah Tepi Sungai Jernih di Jogja, Luas 1451m² SHM Pekarangan Siap Bangun Villa Cuma 275 Juta",
@@ -59,21 +74,6 @@ const properties = [
     kondisi: "Tanah kavling datar siap bangun dengan bentuk melebar ke belakang (ngantong)",
     prospek: "Sangat cocok untuk hunian pribadi, vila, maupun investasi jangka panjang. Berada di kawasan pengembangan rencana lahan kampus UPN (± 10 hektare lebih) dan pengembangan perumahan baru (± 3 hektare)",
     point: "Termurah di kelasnya untuk area Sleman, Tersisa 2 unit terakhir dari 5 kavling (Kavling A2 dan A3), Mudah dijangkau dari Kota Jogja melalui Jl. Godean Km 12, Pemandangan langsung ke area persawahan dan Pegunungan Menoreh"
-  },
-
-  {
-    judul: "Jual Tanah 1499m² SHM Pekarangan Hanya 250 Juta! Bonus Mata Air Melimpah & View Alam Menoreh",
-    lokasi: "Klepuh, Pandanrejo, Kaligesing, Purworejo",
-    mdpl: "600 - 683",
-    harga: "Rp 250.000.000  (Net),-",
-    thumbnail: "DL-263.jpg",
-    video: "https://youtu.be/h_s00mNBwUg",
-    akses: "Jalan cor blok (Hanya 300 meter dari jalan raya provinsi Kaligesing - Nanggulan)",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Tanah datar, subur, dengan vegetasi alami (kelapa & bambu petung)",
-    prospek: "Sangat potensial untuk hunian slow living, villa, atau investasi jangka panjang",
-    point: "Lokasi dikepung mata air, suhu sejuk, dan Lokasi strategis dekat wisata Goa Anjani dan Kiskendo, hanya 45 menit menuju pusat Kota Jogja/Malioboro."
   },
 
   {
