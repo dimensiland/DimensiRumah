@@ -152,6 +152,21 @@ const properties = [
   },
 
   {
+    judul: "TURUN HARGA! Rumah Limasan Siap Huni 1137m² Full Furnished di Kawasan Wisata Menoreh Kulon Progo",
+    lokasi: "Dusun Sibolong, Girimulyo, Giripurwo, Kawasan Wisata Menoreh, Nanggulan, Kulon Progo",
+    mdpl: "711 - 745",
+    harga: "Rp 2,5 Miliar,-",
+    thumbnail: "DL-191.jpg",
+    video: "https://youtu.be/E0HWxPMblDQ",
+    akses: "Mobil masuk lancar, hanya ±1,5 km dari jalan provinsi",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Bangunan konsep Jawa Limasan, 4 kamar tidur, 2 kamar mandi, lantai granit, full interior, bersih, terawat, siap huni (tinggal bawa koper), dilengkapi area parkir luas dan tempat santai/ngopi",
+    prospek: "Sangat potensial untuk hunian pribadi (slow living), tempat kumpul keluarga besar, maupun disewakan sebagai villa wisata dengan tingkat okupansi kawasan yang tinggi",
+    point: "Turun harga signifikan menjadi Rp 2,5 Miliar (sudah termasuk full interior), Luas tanah (1137 m²) dengan nuansa asri khas hutan Menoreh, Dekat berbagai destinasi wisata, Sungai Mudal, Gua Kiskendo, Menoreh Dreamland, Geblek Pari, dll. ±30 menit dari Kota Sleman, ±45 menit dari Bandara YIA, dan ±1 jam dari Malioboro"
+  },
+
+  {
     judul: "Tanah 3700m² View City Light & Gunung di Nanggulan Cuma 350 Juta! Bonus Mata Air & Air Terjun Alami",
     lokasi: "Puncak Moyeng, Giripurwo, Girimulyo, Kulon Progo, D.I. Yogyakarta",
     mdpl: "219 - 289",
