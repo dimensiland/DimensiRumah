@@ -1,6 +1,36 @@
 
 const properties = [
 
+   {
+    judul: "Hanya 325 Juta! Luas 947m² Dekat Geblek Pari dengan Golden View Gunung Merapi & City Light Jogja",
+    lokasi: "Banjarasri (Banjar Arum), Kalibawang, Kulon Progo, Yogyakarta",
+    mdpl: "341 - 368",
+    harga: "Rp 325.000.000 (Net),-",
+    thumbnail: "DL-240.jpg",
+    video: "https://youtu.be/YdLe-b2aukU",
+    akses: "Pinggir jalan aspal kabupaten, lebar jalan saat ini sekitar 6 meter",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Tanah berundak/terasering dengan formasi bebatuan alami yang eksotis. Sangat ideal untuk dimanfaatkan sebagai golden view karena posisinya yang tinggi",
+    prospek: "Sangat cocok untuk investasi jangka panjang, tempat tinggal masa pensiun (slow living), atau dijadikan passive income (bisnis hospitality) dengan membangun kombinasi hunian pemilik (owner) dan beberapa unit vila sewa (potensi sewa harian tinggi karena dekat dengan berbagai destinasi populer)",
+    point: "hamparan sawah, pegunungan Menoreh, suasana berkabut pagi hari, sunrise, hingga pemandangan Gunung Merapi & Merbabu saat cuaca cerah, serta kerlap-kerlip lampu Kota Jogja di malam hari. Berada di kawasan ekosistem wisata yang sudah jadi (dekat dengan Geblek Pari, Mahaloka, Kopi Ingkar Janji, Kopi Klotok Menoreh, Suantari Villa, Niscala Lands, dll.). Hanya berjarak ± 6 km dari Sleman, ± 25 km ke Borobudur, ± 27 km ke Malioboro, dan ± 30 km ke Bandara Internasional (YIA)"
+  },
+
+  {
+    judul: "Tanah Samping Air Terjun Surodipo Berada Di Kaki Gunung Prau, Luas 3034m² Dekat Dieng, Gn. Sindoro",
+    lokasi: "Tawangsari, Kecamatan Wonoboyo, Kabupaten Temanggung, Jawa Tengah di bawah kaki Gunung Prau (Perbatasan Dieng dan Temanggung)",
+    mdpl: "1134 - 1236",
+    harga: "Rp 550.000.000,-",
+    thumbnail: "DL-275.jpg",
+    video: "https://youtu.be/JToiUcUsAN8",
+    akses: "Mobil tidak sampai lokasi (saat ini akses jalan kaki), tersedia opsi sewa/beli lahan parkir di depan. Bisa dikembangkan dengan sarana lift/panggun",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Tanah dengan kontur bervariasi (ada area datar dan tebing/lembah), sangat subur, dan memiliki aura spiritual/ketenangan yang kuat (Amphiteater Semesta)",
+    prospek: "Sangat cocok untuk Private Villa, Kabin Panggung (Glamping), Tempat Meditasi/Yoga, atau Destinasi Wisata Eksklusif berbasis alam",
+    point: "Lokasi unik menempel dengan Air Terjun Surodipo (salah satu yang tertinggi), debit air stabil meski musim panas, dekat dengan berbagai ikon wisata internasional (Dieng, Sikunir, Borobudur), dan merupakan area konservasi yang sangat dijaga kelestarian alamnya"
+  },
+  
   {
     judul: "Jual Kebun Durian Produktif Siap Panen Luas 4000m² Dekat Borobudur Bonus View Gunung & Bisa Dicicil!",
     lokasi: "Copak, Banjarasri, Kec. Kalibawang, Kabupaten Kulon Progo, Daerah Istimewa Yogyakarta",
@@ -137,21 +167,6 @@ const properties = [
   },
 
   {
-    judul: "Hanya 325 Juta! Luas 947m² Dekat Geblek Pari dengan Golden View Gunung Merapi & City Light Jogja",
-    lokasi: "Banjarasri (Banjar Arum), Kalibawang, Kulon Progo, Yogyakarta",
-    mdpl: "341 - 368",
-    harga: "Rp 325.000.000 (Net),-",
-    thumbnail: "DL-240.jpg",
-    video: "https://youtu.be/YdLe-b2aukU",
-    akses: "Pinggir jalan aspal kabupaten, lebar jalan saat ini sekitar 6 meter",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Tanah berundak/terasering dengan formasi bebatuan alami yang eksotis. Sangat ideal untuk dimanfaatkan sebagai golden view karena posisinya yang tinggi",
-    prospek: "Sangat cocok untuk investasi jangka panjang, tempat tinggal masa pensiun (slow living), atau dijadikan passive income (bisnis hospitality) dengan membangun kombinasi hunian pemilik (owner) dan beberapa unit vila sewa (potensi sewa harian tinggi karena dekat dengan berbagai destinasi populer)",
-    point: "hamparan sawah, pegunungan Menoreh, suasana berkabut pagi hari, sunrise, hingga pemandangan Gunung Merapi & Merbabu saat cuaca cerah, serta kerlap-kerlip lampu Kota Jogja di malam hari. Berada di kawasan ekosistem wisata yang sudah jadi (dekat dengan Geblek Pari, Mahaloka, Kopi Ingkar Janji, Kopi Klotok Menoreh, Suantari Villa, Niscala Lands, dll.). Hanya berjarak ± 6 km dari Sleman, ± 25 km ke Borobudur, ± 27 km ke Malioboro, dan ± 30 km ke Bandara Internasional (YIA)"
-  },
-
-  {
     judul: "TURUN HARGA! Rumah Limasan Siap Huni 1137m² Full Furnished di Kawasan Wisata Menoreh Kulon Progo",
     lokasi: "Dusun Sibolong, Girimulyo, Giripurwo, Kawasan Wisata Menoreh, Nanggulan, Kulon Progo",
     mdpl: "711 - 745",
@@ -254,21 +269,6 @@ const properties = [
     kondisi: "Tanah berkontur terasering alami dari ketinggian 1,5 meter di atas jalan memanjang ke atas, mudah ditata tanpa perlu urug (cukup dikepras untuk area parkir 6–7 mobil di bawah, rumah owner di tengah, dan komplek 5 unit villa bertingkat di atas dengan golden view masing-masing)",
     prospek: "Sangat potensial untuk dibangun komplek 5 unit villa sewa bernuansa alam (konsep bebatuan, kaca, dan kayu dengan private pool view sawah; potensi passive income puluhan juta per bulan), hunian masa pensiun (slow living), rumah kebun, maupun investasi land banking sebelum harga tanah sekitar melonjak",
     point: "Skema pembayaran sangat ringan: bisa dicicil/tempo hingga 6 kali (6 bulan), 300 meter ke Villa Swarna Padi & area pembangunan villa premium sekitarnya, 500 meter ke Iwak Kalen Janti & Rumah Rindu, 1 km ke Wiswa Pancoran, 1,5 km ke sentra kuliner hits Menoreh Kopi Ingkar Janji, Kopi Ampirono, Geblek Pari, dan Girimanah Resto, 2 km ke Waza Villa Luxury, 3 km ke Kembang Resort Menoreh & Niskala Lodge, 5 km ke Villa Norwegia & Omah Cantrik"
-  },
-
-  {
-    judul: "Tanah Samping Air Terjun Surodipo Berada Di Kaki Gunung Prau, Luas 3034m² Dekat Dieng, Gn. Sindoro",
-    lokasi: "Tawangsari, Kecamatan Wonoboyo, Kabupaten Temanggung, Jawa Tengah di bawah kaki Gunung Prau (Perbatasan Dieng dan Temanggung)",
-    mdpl: "1134 - 1236",
-    harga: "Rp 550.000.000,-",
-    thumbnail: "DL-275.jpg",
-    video: "https://youtu.be/JToiUcUsAN8",
-    akses: "Mobil tidak sampai lokasi (saat ini akses jalan kaki), tersedia opsi sewa/beli lahan parkir di depan. Bisa dikembangkan dengan sarana lift/panggun",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Tanah dengan kontur bervariasi (ada area datar dan tebing/lembah), sangat subur, dan memiliki aura spiritual/ketenangan yang kuat (Amphiteater Semesta)",
-    prospek: "Sangat cocok untuk Private Villa, Kabin Panggung (Glamping), Tempat Meditasi/Yoga, atau Destinasi Wisata Eksklusif berbasis alam",
-    point: "Lokasi unik menempel dengan Air Terjun Surodipo (salah satu yang tertinggi), debit air stabil meski musim panas, dekat dengan berbagai ikon wisata internasional (Dieng, Sikunir, Borobudur), dan merupakan area konservasi yang sangat dijaga kelestarian alamnya"
   },
 
   {
