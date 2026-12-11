@@ -1,6 +1,21 @@
 
 const properties = [
 
+    {
+    judul: "HANYA 295 JUTA! Luas 1377m² Samping Sungai Progo, Dekat Jalan Provinsi, Geblek Pari & Kota Jogja!",
+    lokasi: "Kembang, Nanggulan, Kulon Progo, D.I. Yogyakarta",
+    mdpl: "89-103",
+    harga: "Rp 295.000.000,-",
+    thumbnail: "DL-317.jpg",
+    video: "https://youtu.be/G1afSC07qGI",
+    akses: "Jalan cor/aspal mobil masuk (hanya ± 80–100 meter dari jalan provinsi Kenteng - Dekso)",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Tanah berkontur terasering alami; bagian depan relatif datar (cocok untuk parkir mobil & bangunan utama), bagian belakang melandai langsung menghadap aliran Sungai Progo",
+    prospek: "Sangat potensial untuk private villa, retreat center, resto/cafe nuansa alam, rumah kebun slow living, maupun investasi land banking mengingat Nanggulan berkembang pesat sebagai kawasan wisata dan dekat rencana exit tol",
+    point: "Harga sangat terjangkau (di bawah Rp 300 juta untuk luas 1.300+ m² ber-SHM Pekarangan). Posisi lahan langsung borderless dengan Sungai Progo (riverfront view). Akses cepat ke jalur wisata Nanggulan (Geblek Pari, Kopi Ampirono, dll.) dan jalan provinsi. Legalitas aman dan siap proses balik nama"
+  },
+   
    {
     judul: "Hanya 325 Juta! Luas 947m² Dekat Geblek Pari dengan Golden View Gunung Merapi & City Light Jogja",
     lokasi: "Banjarasri (Banjar Arum), Kalibawang, Kulon Progo, Yogyakarta",
@@ -346,21 +361,6 @@ const properties = [
     point: "Memiliki akses sumber mata air alami di samping lahan, Pembayaran fleksibel (bisa dirembuk bertahap), 2 km ke Balai Bungah Glamping, 5 km ke sentra kuliner Kopi Ingkar Janji, 8 km ke Niskala Lodge, Geblek Pari, Mahaloka Paradise, dan Girimanah Resto, 10 km ke Menoreh Rock Cabin, 10 km (20 menit) ke Pusat Kota Sleman, 12 km ke Destinasi Wisata Tumpeng Menoreh, Sekitar 25 km (45 menit) ke Kawasan Malioboro & Pusat Kota Jogja, Sekitar 36 km (1 jam) ke Bandara Internasional Yogyakarta (YIA)"
   },
   
-  {
-    judul: "HANYA 295 JUTA! Luas 1377m² Samping Sungai Progo, Dekat Jalan Provinsi, Geblek Pari & Kota Jogja!",
-    lokasi: "Kembang, Nanggulan, Kulon Progo, D.I. Yogyakarta",
-    mdpl: "89-103",
-    harga: "Rp 295.000.000,-",
-    thumbnail: "DL-317.jpg",
-    video: "https://youtu.be/G1afSC07qGI",
-    akses: "Jalan cor/aspal mobil masuk (hanya ± 80–100 meter dari jalan provinsi Kenteng - Dekso)",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Tanah berkontur terasering alami; bagian depan relatif datar (cocok untuk parkir mobil & bangunan utama), bagian belakang melandai langsung menghadap aliran Sungai Progo",
-    prospek: "Sangat potensial untuk private villa, retreat center, resto/cafe nuansa alam, rumah kebun slow living, maupun investasi land banking mengingat Nanggulan berkembang pesat sebagai kawasan wisata dan dekat rencana exit tol",
-    point: "Harga sangat terjangkau (di bawah Rp 300 juta untuk luas 1.300+ m² ber-SHM Pekarangan). Posisi lahan langsung borderless dengan Sungai Progo (riverfront view). Akses cepat ke jalur wisata Nanggulan (Geblek Pari, Kopi Ampirono, dll.) dan jalan provinsi. Legalitas aman dan siap proses balik nama"
-  },
-
   {
     judul: "Jual Tanah View  Air Terjun Mangku Sungai Luas 2187m², Cocok Untuk Glamping Atau Slow Living",
     lokasi: "Ngetak, Pagerharjo, Samigaluh, Kulon Progo (Jogja Barat / Kawasan Perbukitan Menoreh)",
