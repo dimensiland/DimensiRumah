@@ -16,6 +16,21 @@ const properties = [
     point: "hamparan sawah, pegunungan Menoreh, suasana berkabut pagi hari, sunrise, hingga pemandangan Gunung Merapi & Merbabu saat cuaca cerah, serta kerlap-kerlip lampu Kota Jogja di malam hari. Berada di kawasan ekosistem wisata yang sudah jadi (dekat dengan Geblek Pari, Mahaloka, Kopi Ingkar Janji, Kopi Klotok Menoreh, Suantari Villa, Niscala Lands, dll.). Hanya berjarak ± 6 km dari Sleman, ± 25 km ke Borobudur, ± 27 km ke Malioboro, dan ± 30 km ke Bandara Internasional (YIA)"
   },
 
+   {
+    judul: "HANYA 220 JUTA! Tanah SHM Pekarangan 413m² di Jalur Wisata Nanggulan View Sawah & Gunung MenorehHANYA 220 JUTA! Tanah SHM Pekarangan 413m² di Jalur Wisata Nanggulan View Sawah & Gunung Menoreh",
+    lokasi: "Lengkong, Donomulyo, Nanggulan, Kulon Progo, D.I. Yogyakarta",
+    mdpl: "100-102",
+    harga: "Rp 220.000.000,-",
+    thumbnail: "DL-281.jpg",
+    video: "https://youtu.be/w6umwmxrrqY",
+    akses: "Mobil Sampai Lokasi, Hanya 100 meter dari Jalan Provinsi",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Tanah datar siap bangun, pemandangan terbuka langsung menghadap sawah terasering hijau dan deretan Perbukitan Menoreh tanpa halangan",
+    prospek: "Sangat ideal untuk hunian slow living, kebun produktif, komplek 2 unit villa privat untuk passive income, maupun tabungan investasi jangka panjang",
+    point: "100 meter dari Jalan Raya Provinsi, 3 km ke Rencana Pintu Exit Tol Sentolo, 1 km ke Omah Cantrik & Rumah Rindu, 3 km ke Labarka Villa & Resto, Villa Norwegia, dan Swarna Padi Villa, 4 km ke Waza Villa Laksari, 5 km ke Kembang Resort Menoreh, 5 km ke Perbatasan Sleman / Jalur Masuk Kota Jogja, 500 meter ke Ndalem Palerenan"
+  },
+
   {
     judul: "Tanah Samping Air Terjun Surodipo Berada Di Kaki Gunung Prau, Luas 3034m² Dekat Dieng, Gn. Sindoro",
     lokasi: "Tawangsari, Kecamatan Wonoboyo, Kabupaten Temanggung, Jawa Tengah di bawah kaki Gunung Prau (Perbatasan Dieng dan Temanggung)",
@@ -450,22 +465,7 @@ const properties = [
     prospek: "Cocok untuk hunian slow living, rumah singgah, villa, maupun kebun buah (durian/alpukat) di kawasan berkembang",
     point: "Dekat kawasan wisata unggulan Kulon Progo (±3 km dari Air Terjun Sidoharjo, dekat Tumpeng Menoreh, Teras Menoreh, Resto, dan Paralayang Giri Sembung Kaliwang), Dekat fasilitas umum (±5 km dari Pasar Boro), Akses mudah: hanya ±6-7 km dari batas Sleman (Minggir), ±45 menit ke Kota Jogja (Malioboro), dan ±45-60 menit ke Bandara YIA, Jaringan listrik dan air sudah masuk ke lokasi"
   },
-  
-  {
-    judul: "HANYA 220 JUTA! Tanah SHM Pekarangan 413m² di Jalur Wisata Nanggulan View Sawah & Gunung MenorehHANYA 220 JUTA! Tanah SHM Pekarangan 413m² di Jalur Wisata Nanggulan View Sawah & Gunung Menoreh",
-    lokasi: "Lengkong, Donomulyo, Nanggulan, Kulon Progo, D.I. Yogyakarta",
-    mdpl: "100-102",
-    harga: "Rp 220.000.000,-",
-    thumbnail: "DL-281.jpg",
-    video: "https://youtu.be/w6umwmxrrqY",
-    akses: "Mobil Sampai Lokasi, Hanya 100 meter dari Jalan Provinsi",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Tanah datar siap bangun, pemandangan terbuka langsung menghadap sawah terasering hijau dan deretan Perbukitan Menoreh tanpa halangan",
-    prospek: "Sangat ideal untuk hunian slow living, kebun produktif, komplek 2 unit villa privat untuk passive income, maupun tabungan investasi jangka panjang",
-    point: "100 meter dari Jalan Raya Provinsi, 3 km ke Rencana Pintu Exit Tol Sentolo, 1 km ke Omah Cantrik & Rumah Rindu, 3 km ke Labarka Villa & Resto, Villa Norwegia, dan Swarna Padi Villa, 4 km ke Waza Villa Laksari, 5 km ke Kembang Resort Menoreh, 5 km ke Perbatasan Sleman / Jalur Masuk Kota Jogja, 500 meter ke Ndalem Palerenan"
-  },
-  
+    
   {
     judul: "Termurah!! Luas 844m² Di Pakem Jl Kaliurang Dekat Ekosistem Wisata Terkenal Cocok Untuk Slow Living",
     lokasi: "Purwobinangun, Pakem, Sleman, D.I. Yogyakarta",
@@ -674,6 +674,21 @@ const properties = [
     kondisi: "Kontur tanah datar sempurna (jarang ada tanah berkontur rata di lereng bukit/Turi-Pakem), tanah sangat subur, saat ini sudah aktif menjadi kebun produktif (kebun salak sepanjang lahan, pohon nangka, pohon alpukat, pohon melinjo), serta menghadap panorama matahari terbenam (sunset)",
     prospek: "Sangat ideal untuk hunian masa pensiun (slow living), rumah kebun keluarga/villa peristirahatan pribadi bernuansa alam sejuk, meneruskan kebun buah produktif (durian, alpukat, atau salak), maupun aset investasi land banking jangka panjang di koridor wisata Sleman",
     point: "Legalitas sudah SHM utuh dengan luas 1639m², Kontur tanah datar memanjang (12 m x 150 m), hemat tanpa biaya perataan/urug, Harga super hemat hanya Rp 275 Juta Nett, Air melimpah (pralon air desa siap pakai) dan listrik sudah tersedia, Bonus tanaman produktif siap panen (salak, alpukat, nangka, melinjo), 500–600 meter (2 menit) ke Wisata Kebun Anggur Brazil / Kebun Anggur Ngepring"
+  },
+
+   {
+    judul: "Tanah Luas 1034m² Hanya 475Rb/m²! View Sawah & City Light Kota Jogja Cocok Untuk Villa & Slow Living",
+    lokasi: "Banjararum, Kalibawang, Kulon Progo, D.I. Yogyakarta",
+    mdpl: "175-182",
+    harga: "Rp 475.000/m,-",
+    thumbnail: "DL-325.jpg",
+    video: "https://youtu.be/muTqtxAtEUQ",
+    akses: "Langsung mangku jalan raya, akses sangat mudah, mobil bisa langsung masuk ke lokasi",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Bagian atas tanah datar siap bangun, posisi tanah naik 2–3 meter dari jalan, tanah kuat dan tidak rawan longsor, saat ini agak rimbun rumput/ilalang, dengan view persawahan, perlembahan, perbukitan, hingga city light Kota Jogja",
+    prospek: "Sangat cocok untuk rumah hunian, rumah pensiun, maupun pembangunan villa",
+    point: "langsung mangku jalan raya, Berada di kawasan ekosistem wisata, 2 km ke Kopi Ingkar Janji, Geblek Pari, Mahaloka, Giri Manah, dan Villa Kembang Menoreh, 3 km ke wisata Nanggulan Ada Swantari Villa, Teraloka, Ampirono, Dadap Sumilir, Iwak Kalen, 6 km ke Kota Sleman, 20 km ke Borobudur, Malioboro, dan Tugu Yogyakarta, serta 30 km ke Bandara Yogyakarta"
   },
 
   {
