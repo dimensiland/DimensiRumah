@@ -2,6 +2,21 @@
 const properties = [
 
    {
+    judul: "MURAH! Tanah Luas 545m² Hanya 150Jt! View Sawah & Bukit Lingkungan Asri Cocok Untuk Slow Living",
+    lokasi: "Bringin, Ngluwar, Kecamatan Ngluwar, Kabupaten Magelang, Jawa Tengah",
+    mdpl: "150-155",
+    harga: "Rp 150.000.000 (Nett),-",
+    thumbnail: "DL-306.jpg",
+    video: "https://youtu.be/Plnr3NnEQ7o",
+    akses: "Akses jalan lingkungan, mobil leluasa dan lancar masuk sampai ke lokasi tanah",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Kontur tanah datar siap bangun, batas tanah sudah ada pondasi batu, terdapat pohon jati dan kelapa di lokasi, serta menyajikan pemandangan terbuka persawahan hijau dan gugusan Perbukitan Menoreh. Tepat di depannya terdapat kolam-kolam ikan nganggur 300 m² yang bisa disewa jangka panjang (hingga 20 tahun)",
+    prospek: "Sangat ideal untuk hunian masa pensiun (slow living) bernuansa gemercik air, pembangunan 2–3 unit villa couple sewa (passive income), rumah kebun sayur terintegrasi kolam perikanan/peternakan, maupun investasi aset land banking menjelang operasional jalan tol",
+    point: "Dilintasi aliran air jernih alami tanpa henti bahkan saat musim kemarau, Opsi tambahan sewa lahan kolam ikan 300 m² jangka panjang (hingga 20 tahun) tepat di depannya, 5 menit ke rencana Gerbang / Pintu Tol Banyudono / Tol Tempel, 20 menit ke Kawasan Wisata Candi Borobudur, Sekitar 45 menit ke Pusat Kota Jogja / Malioboro, Sekitar 1 jam ke Bandara Internasional Yogyakarta (YIA)"
+  },
+   
+   {
     judul: "Tanah Luas 2994m² Hanya 250Rb/m Pinggir Jalan Provinsi View Lembah & Sawah Cocok Untuk Slow Living!",
     lokasi: "Purwoharjo, Kecamatan Samigaluh, Kabupaten Kulon Progo, D.I. Yogyakarta",
     mdpl: "217-274",
