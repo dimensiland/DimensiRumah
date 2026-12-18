@@ -1,6 +1,21 @@
 
 const properties = [
 
+       {
+    judul: "Tanah Murah 700m² View Sawah & Gunung Menoreh di Sleman | Dekat Mang Engking & Pintu Tol",
+    lokasi: "Plumbon, Sendangsari, Minggir, Sleman Barat, D.I. Yogyakarta",
+    mdpl: "110 - 130",
+    harga: "Rp 395.000.000,-",
+    thumbnail: "DL-026.jpg",
+    video: "https://youtu.be/TxDTI_8L4QI",
+    akses: "Berjarak sekitar 20–30 meter dari jalan aspal utama, namun jalur masuk langsung menuju lokasi saat ini masih berupa tanah/jalan eksisting (disarankan untuk dicor)",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Tanah subur siap bangun yang saat ini ditanami pohon pisang dan kelapa",
+    prospek: "Sangat cocok untuk konsep slow living, tempat tinggal sekaligus kantor remote, maupun dibangun menjadi 2 unit vila sebagai aset investasi (passive income)",
+    point: "Memiliki pemandangan alam (view gunung & sawah) yang indah dan udara yang sangat segar, Dekat dengan pintu tol Jogja–Semarang (sekitar 7 km), Hanya 1 km dari Kantor Kecamatan Minggir, Pasar Minggir, rumah sakit, dan pom bensin, Berjarak sekitar 15 km (kurang lebih 20–30 menit) dari kawasan Malioboro, Kota Jogja"
+  },
+     
      {
     judul: "Villa 600m² Mewah Private Pool View Sawah Di Nanggulan 30 Menit Ke Malioboro & Dekat Bandara YIA",
     lokasi: "Kemiri, Wijimulyo, Nanggulan, Kulon Progo, D.I. Yogyakarta",
@@ -571,21 +586,6 @@ const properties = [
     point: "3 km dari rencana Exit Tol Sentolo, 1 km dari Pasar Nanggulan & fasilitas umum (Puskesmas, Polsek, RS Nyi Ageng Serang, 2 km dari La Barka Resort & Palerenan 30 menit ke pusat Kota Jogja / Malioboro, 30–45 menit ke Bandara YIA"
   },
    
-  {
-    judul: "Tanah Murah 700m² View Sawah & Gunung Menoreh di Sleman | Dekat Mang Engking & Pintu Tol",
-    lokasi: "Plumbon, Sendangsari, Minggir, Sleman Barat, D.I. Yogyakarta",
-    mdpl: "110 - 130",
-    harga: "Rp 395.000.000,-",
-    thumbnail: "DL-026.jpg",
-    video: "https://youtu.be/TxDTI_8L4QI",
-    akses: "Berjarak sekitar 20–30 meter dari jalan aspal utama, namun jalur masuk langsung menuju lokasi saat ini masih berupa tanah/jalan eksisting (disarankan untuk dicor)",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Tanah subur siap bangun yang saat ini ditanami pohon pisang dan kelapa",
-    prospek: "Sangat cocok untuk konsep slow living, tempat tinggal sekaligus kantor remote, maupun dibangun menjadi 2 unit vila sebagai aset investasi (passive income)",
-    point: "Memiliki pemandangan alam (view gunung & sawah) yang indah dan udara yang sangat segar, Dekat dengan pintu tol Jogja–Semarang (sekitar 7 km), Hanya 1 km dari Kantor Kecamatan Minggir, Pasar Minggir, rumah sakit, dan pom bensin, Berjarak sekitar 15 km (kurang lebih 20–30 menit) dari kawasan Malioboro, Kota Jogja"
-  },
-
   {
     judul: "Tanah Sejuk Luas 1125m² Pinggir Jalan Provinsi View Bukit Menoreh Hanya 350Jt Nego",
     lokasi: "Pagerharjo, Kecamatan Samigaluh, Kabupaten Kulon Progo",
