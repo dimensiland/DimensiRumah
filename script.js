@@ -1,6 +1,36 @@
 
 const properties = [
 
+     {
+    judul: "Villa 600m² Mewah Private Pool View Sawah Di Nanggulan 30 Menit Ke Malioboro & Dekat Bandara YIA",
+    lokasi: "Kemiri, Wijimulyo, Nanggulan, Kulon Progo, D.I. Yogyakarta",
+    mdpl: "68-94",
+    harga: "Rp 1.850.000.000,-",
+    thumbnail: "DL-211.jpg",
+    video: "https://youtu.be/XQ6hAsCbFsM",
+    akses: "Berada di pinggir jalan lingkungan (Jalan Setapak warga), berjarak hanya 200 meter dari jalan provinsi dan sekitar 3 km dari rencana pintu tol Sentolo",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Properti ditawarkan dengan konsep inden/rencana pembangunan Vila Nanggulan Joglo (berkonsep tradisional kontemporer/Jawa-modern yang memadukan unsur etnik khas Jogja dengan sentuhan minimalis bersih). Desain 3D dan gambar kerja sudah siap dieksekusi setelah kesepakatan",
+    prospek: "Sangat potensial sebagai investasi properti, vila komersial/persewaan, tempat istirahat pribadi, maupun tempat singgah pariwisata karena lokasinya strategis di area berkembang Yogyakarta Barat",
+    point: "Hanya 30 menit ke Malioboro (sekitar 15-18 km) dan 35 menit ke Bandara YIA (sekitar 25 km), Dekat dengan berbagai destinasi kuliner dan resort ternama seperti Resto La Barca (2 km), Rumah Rindu (3 km), The Palerenan (2 km), Mahaloka (7 km), dan Studio Alam Gamplong (7 km), Tata ruang vila privat dilengkapi dengan fasilitas area parkir untuk 3 mobil"
+  },
+
+      {
+    judul: "HANYA 220 JUTA! Tanah SHM Pekarangan 413m² di Jalur Wisata Nanggulan View Sawah & Gunung MenorehHANYA 220 JUTA! Tanah SHM Pekarangan 413m² di Jalur Wisata Nanggulan View Sawah & Gunung Menoreh",
+    lokasi: "Lengkong, Donomulyo, Nanggulan, Kulon Progo, D.I. Yogyakarta",
+    mdpl: "100-102",
+    harga: "Rp 220.000.000,-",
+    thumbnail: "DL-281.jpg",
+    video: "https://youtu.be/w6umwmxrrqY",
+    akses: "Mobil Sampai Lokasi, Hanya 100 meter dari Jalan Provinsi",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Tanah datar siap bangun, pemandangan terbuka langsung menghadap sawah terasering hijau dan deretan Perbukitan Menoreh tanpa halangan",
+    prospek: "Sangat ideal untuk hunian slow living, kebun produktif, komplek 2 unit villa privat untuk passive income, maupun tabungan investasi jangka panjang",
+    point: "100 meter dari Jalan Raya Provinsi, 3 km ke Rencana Pintu Exit Tol Sentolo, 1 km ke Omah Cantrik & Rumah Rindu, 3 km ke Labarka Villa & Resto, Villa Norwegia, dan Swarna Padi Villa, 4 km ke Waza Villa Laksari, 5 km ke Kembang Resort Menoreh, 5 km ke Perbatasan Sleman / Jalur Masuk Kota Jogja, 500 meter ke Ndalem Palerenan"
+  },
+   
    {
     judul: "MURAH! Tanah Luas 545m² Hanya 150Jt! View Sawah & Bukit Lingkungan Asri Cocok Untuk Slow Living",
     lokasi: "Bringin, Ngluwar, Kecamatan Ngluwar, Kabupaten Magelang, Jawa Tengah",
@@ -44,21 +74,6 @@ const properties = [
     kondisi: "Tanah berundak/terasering dengan formasi bebatuan alami yang eksotis. Sangat ideal untuk dimanfaatkan sebagai golden view karena posisinya yang tinggi",
     prospek: "Sangat cocok untuk investasi jangka panjang, tempat tinggal masa pensiun (slow living), atau dijadikan passive income (bisnis hospitality) dengan membangun kombinasi hunian pemilik (owner) dan beberapa unit vila sewa (potensi sewa harian tinggi karena dekat dengan berbagai destinasi populer)",
     point: "hamparan sawah, pegunungan Menoreh, suasana berkabut pagi hari, sunrise, hingga pemandangan Gunung Merapi & Merbabu saat cuaca cerah, serta kerlap-kerlip lampu Kota Jogja di malam hari. Berada di kawasan ekosistem wisata yang sudah jadi (dekat dengan Geblek Pari, Mahaloka, Kopi Ingkar Janji, Kopi Klotok Menoreh, Suantari Villa, Niscala Lands, dll.). Hanya berjarak ± 6 km dari Sleman, ± 25 km ke Borobudur, ± 27 km ke Malioboro, dan ± 30 km ke Bandara Internasional (YIA)"
-  },
-
-   {
-    judul: "HANYA 220 JUTA! Tanah SHM Pekarangan 413m² di Jalur Wisata Nanggulan View Sawah & Gunung MenorehHANYA 220 JUTA! Tanah SHM Pekarangan 413m² di Jalur Wisata Nanggulan View Sawah & Gunung Menoreh",
-    lokasi: "Lengkong, Donomulyo, Nanggulan, Kulon Progo, D.I. Yogyakarta",
-    mdpl: "100-102",
-    harga: "Rp 220.000.000,-",
-    thumbnail: "DL-281.jpg",
-    video: "https://youtu.be/w6umwmxrrqY",
-    akses: "Mobil Sampai Lokasi, Hanya 100 meter dari Jalan Provinsi",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Tanah datar siap bangun, pemandangan terbuka langsung menghadap sawah terasering hijau dan deretan Perbukitan Menoreh tanpa halangan",
-    prospek: "Sangat ideal untuk hunian slow living, kebun produktif, komplek 2 unit villa privat untuk passive income, maupun tabungan investasi jangka panjang",
-    point: "100 meter dari Jalan Raya Provinsi, 3 km ke Rencana Pintu Exit Tol Sentolo, 1 km ke Omah Cantrik & Rumah Rindu, 3 km ke Labarka Villa & Resto, Villa Norwegia, dan Swarna Padi Villa, 4 km ke Waza Villa Laksari, 5 km ke Kembang Resort Menoreh, 5 km ke Perbatasan Sleman / Jalur Masuk Kota Jogja, 500 meter ke Ndalem Palerenan"
   },
 
   {
@@ -434,21 +449,6 @@ const properties = [
     kondisi: "Tanah datar asli, tanah subur, siap bangun untuk 1 hingga 2 rumah",
     prospek: "Sangat ideal untuk rumah tinggal keluarga, rumah masa pensiun, tempat singgah mahasiswa, dibagi menjadi 2 kavling rumah, maupun instrumen investasi jangka panjang dekat kota Jogja",
     point: "1 km ke Pasar Ngijon, 1,5 km ke Sekolah Modern Bina Umat & Sendang, Jatiningsih, 2 km dari Outer Ring Road Jogja, Dekat Kawasan Wisata Studio Alam Gamplong, 15 Menit (5 – 8 km) ke Pintu Tol Gamping, Kampus Terpadu UMY, & Al-Azhar Ring Road Barat, 30 Menit ke Kawasan Tugu Jogja & Malioboro, 30 – 45 Menit ke Kampus UGM Yogyakarta, 45 Menit ke Bandara Internasional Yogyakarta (YIA / Wates)"
-  },
-
-  {
-    judul: "Villa 600m² Mewah Private Pool View Sawah Di Nanggulan 30 Menit Ke Malioboro & Dekat Bandara YIA",
-    lokasi: "Kemiri, Wijimulyo, Nanggulan, Kulon Progo, D.I. Yogyakarta",
-    mdpl: "68-94",
-    harga: "Rp 1.850.000.000,-",
-    thumbnail: "DL-211.jpg",
-    video: "https://youtu.be/XQ6hAsCbFsM",
-    akses: "Berada di pinggir jalan lingkungan (Jalan Setapak warga), berjarak hanya 200 meter dari jalan provinsi dan sekitar 3 km dari rencana pintu tol Sentolo",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Properti ditawarkan dengan konsep inden/rencana pembangunan Vila Nanggulan Joglo (berkonsep tradisional kontemporer/Jawa-modern yang memadukan unsur etnik khas Jogja dengan sentuhan minimalis bersih). Desain 3D dan gambar kerja sudah siap dieksekusi setelah kesepakatan",
-    prospek: "Sangat potensial sebagai investasi properti, vila komersial/persewaan, tempat istirahat pribadi, maupun tempat singgah pariwisata karena lokasinya strategis di area berkembang Yogyakarta Barat",
-    point: "Hanya 30 menit ke Malioboro (sekitar 15-18 km) dan 35 menit ke Bandara YIA (sekitar 25 km), Dekat dengan berbagai destinasi kuliner dan resort ternama seperti Resto La Barca (2 km), Rumah Rindu (3 km), The Palerenan (2 km), Mahaloka (7 km), dan Studio Alam Gamplong (7 km), Tata ruang vila privat dilengkapi dengan fasilitas area parkir untuk 3 mobil"
   },
   
   {
