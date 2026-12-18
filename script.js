@@ -301,6 +301,21 @@ const properties = [
     point: "Skema pembayaran sangat ringan: bisa dicicil/tempo hingga 6 kali (6 bulan), 300 meter ke Villa Swarna Padi & area pembangunan villa premium sekitarnya, 500 meter ke Iwak Kalen Janti & Rumah Rindu, 1 km ke Wiswa Pancoran, 1,5 km ke sentra kuliner hits Menoreh Kopi Ingkar Janji, Kopi Ampirono, Geblek Pari, dan Girimanah Resto, 2 km ke Waza Villa Luxury, 3 km ke Kembang Resort Menoreh & Niskala Lodge, 5 km ke Villa Norwegia & Omah Cantrik"
   },
 
+   {
+    judul: "MURAH! Tanah 5830m² Hanya 500Jt! View Bukit Menoreh Dekat Paralayang Cocok Untuk Villa & Slow Living",
+    lokasi: "Puser, Kalibawang, Kulon Progo, D.I. Yogyakarta",
+    mdpl: "433-460",
+    harga: "Rp 500.000.000 (Net),-",
+    thumbnail: "DL-326.jpg",
+    video: "https://youtu.be/LmRqW2TyPxo",
+    akses: "Jalan cor, akses mobil lancar masuk sampai ke lokasi tanah",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Bagian depan datar sejajar/mangku jalan, bagian belakang berkontur trap/terasering alami 2–3 meter hingga datar di bagian bawah. Tanah sangat subur, terdapat aliran sungai di samping dan di trap paling bawah, dengan pemandangan langsung Perbukitan Menoreh dan lembah",
+    prospek: "Sangat cocok untuk hunian masa pensiun, rumah kebun produktif, maupun dibangun kompleks 4–5 unit villa dengan kolam renang pribadi untuk passive income",
+    point: "Dekat dengan Paralayang Giri Sembung, 3 km dari Jalur Sepeda Luna Maya, 4 km dari Teras Menoreh & Kripala Resto, 5 km dari Air Terjun Sidoharjo, 12 km dari kawasan wisata Nanggulan Ada Dadap Sumilir, Ampirono, Teraloka, Suantari Villa, Kopi Ingkar Janji, 15 km dari Desa Wisata Tinalah, 20 km dari Malioboro, 21 km dari Tugu Yogyakarta, 24 km dari Candi Borobudur, 25 km dari Tumpeng Menoreh, dan 28 km dari Bandara Internasional Yogyakarta"
+  },
+
   {
     judul: "TURUN HARGA! 350Juta  Luas 2526m² Di Kawasan Wisata Villa & Resto Dengan View Kota Jogja",
     lokasi: "Muten, Pendoworejo, Kecamatan Girimulyo, Kabupaten Kulon Progo",
