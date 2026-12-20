@@ -90,9 +90,13 @@ const properties = [
     prospek: "Sangat potensial untuk hunian masa pensiun (slow living) yang terintegrasi dengan bisnis komplek 3 unit villa premium + kolam renang/infinity pool berlatar lembah (potensi tarif sewa Rp 1 Juta – 2,5 Juta/malam dengan proyeksi passive income hingga Rp 25–50 Juta/bulan)",
     point: "Berada di jalur utama menuju Wisata Tumpeng Menoreh & Menoreh Rock Cabin (7 km), 1 km ke Desa Wisata Tinalah, 3–4 km (5 menit) ke Teras Menoreh, Kripala Resto, dan Pasar Dekso, 7 km (10 menit) ke Perbatasan Sleman / Pasar Minggir, 15 menit ke kawasan ekosistem wisata Nanggulan (Mahaloka Paradise, Geblek Pari, Giri Manah, Niskala Lodge, Kembang Resort Menoreh, Suwantari Villa, dan Jalur Luna Maya), Sekitar 25 km (45 menit) ke Malioboro & Pusat Kota Jogja, Sekitar 35 km (1 jam) ke Bandara Internasional Yogyakarta (YIA)"
   },
-     // Batas List Tayang Bulan Desember_____________________________________________________________________
-  // Batas List Yang Sudah Update Tayang Youtube_____________________________________________________________
-  // By. Choky Pinky_________________________________________________________________________________________
+
+       
+     // Batas List Tayang Bulan Desember________________________________________________________________________________
+  // Batas List Pak Arif Yang Sudah Update Tayang Youtube_______________________________________________________________
+  // By. Choky Pinky____________________________________________________________________________________________________
+
+       
    {
     judul: "Hanya 325 Juta! Luas 947m² Dekat Geblek Pari dengan Golden View Gunung Merapi & City Light Jogja",
     lokasi: "Banjarasri (Banjar Arum), Kalibawang, Kulon Progo, Yogyakarta",
@@ -677,7 +681,13 @@ const properties = [
     prospek: "Sangat cocok untuk rumah pensiun, rumah di hari tua, hunian konsep slow living, rumah panggung, berkebun, membuat taman/gazebo, maupun kolam ikan",
     point: "Tepat di depan tanah mengalir Selokan Mataram yang airnya melimpah sepanjang tahun. Lokasi sangat strategis: kurang dari 1 km dari Jalan Dekso, 1,4 km dari Parimboro, 2,7 km dari Resto Unagi, 5,3 km dari Air Terjun Sidoharjo, 10 km dari kawasan wisata Nanggulan (Swantari Villa, Ampirono, Terraloka, Iwak Kalen), 11 km dari Candi Borobudur, 12 km dari Menoreh Rock Cabin, 14 km dari Tumpeng Menoreh, 17 km dari Malioboro & Tugu Yogyakarta, serta 30 km dari Bandara YIA"
   },
+       
 
+     // Batas List Tayang Bulan Desember________________________________________________________________________________________
+  // Batas List Selain Pak Arif Yang Sudah Update Tayang Youtube________________________________________________________________
+  // By. Choky Pinky____________________________________________________________________________________________________________
+
+       
   {
     judul: "Tanah Luas 4108m² Hanya 350rb/m!! Pekarangan Dengan Kebun Duren & Alpukat Subur Dekat Bandara YIA",
     lokasi: "Hargomulyo, Kokap, Kabupaten Kulon Progo",
@@ -693,21 +703,6 @@ const properties = [
     point: "5 km (± 10 Menit) ke Bandara Internasional Yogyakarta (YIA). 4 km ke Hotel Berbintang (Swiss-Belhotel, Morazen, Novotel). 1 - 1,5 km ke Pasar Tradisional (Pasar Pripih). 4 km ke Jalan Nasional / 3 km ke Jalan Kabupaten. 9 km ke Kota Wates, Stasiun Wates, & Alun-alun Wates. 34 km ke Tugu Jogja. Total 158 Pohon Buah: 80 Pohon Durian Musang King, 15 Pohon Durian Duri Hitam, 9 Pohon Durian Bawor, 3 Pohon Durian Tembaga, 48 Pohon Alpukat (Sudah belajar berbuah)"
   },
 
-  {
-    judul: "MURAH! Hanya 275Jt Tanah Luas 1639m² Udara Sejuk Cocok Untuk Slow Living & Kebun Buah!",
-    lokasi: "Ngepring, Purwobinangun, Kecamatan Pakem (Perbatasan Turi), Kabupaten Sleman, D.I. Yogyakarta",
-    mdpl: "723-755",
-    harga: "Rp 275.000.000,-",
-    thumbnail: "DL-312.jpg",
-    video: "https://youtu.be/lSIhfDQNo5s",
-    akses: "Akses mobil masuk lancar sampai ke lokasi, jalan aspal dan cor lingkungan",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Kontur tanah datar sempurna (jarang ada tanah berkontur rata di lereng bukit/Turi-Pakem), tanah sangat subur, saat ini sudah aktif menjadi kebun produktif (kebun salak sepanjang lahan, pohon nangka, pohon alpukat, pohon melinjo), serta menghadap panorama matahari terbenam (sunset)",
-    prospek: "Sangat ideal untuk hunian masa pensiun (slow living), rumah kebun keluarga/villa peristirahatan pribadi bernuansa alam sejuk, meneruskan kebun buah produktif (durian, alpukat, atau salak), maupun aset investasi land banking jangka panjang di koridor wisata Sleman",
-    point: "Legalitas sudah SHM utuh dengan luas 1639m², Kontur tanah datar memanjang (12 m x 150 m), hemat tanpa biaya perataan/urug, Harga super hemat hanya Rp 275 Juta Nett, Air melimpah (pralon air desa siap pakai) dan listrik sudah tersedia, Bonus tanaman produktif siap panen (salak, alpukat, nangka, melinjo), 500–600 meter (2 menit) ke Wisata Kebun Anggur Brazil / Kebun Anggur Ngepring"
-  },
-
    {
     judul: "Tanah Luas 1034m² Hanya 475Rb/m²! View Sawah & City Light Kota Jogja Cocok Untuk Villa & Slow Living",
     lokasi: "Banjararum, Kalibawang, Kulon Progo, D.I. Yogyakarta",
@@ -721,22 +716,8 @@ const properties = [
     kondisi: "Bagian atas tanah datar siap bangun, posisi tanah naik 2–3 meter dari jalan, tanah kuat dan tidak rawan longsor, saat ini agak rimbun rumput/ilalang, dengan view persawahan, perlembahan, perbukitan, hingga city light Kota Jogja",
     prospek: "Sangat cocok untuk rumah hunian, rumah pensiun, maupun pembangunan villa",
     point: "langsung mangku jalan raya, Berada di kawasan ekosistem wisata, 2 km ke Kopi Ingkar Janji, Geblek Pari, Mahaloka, Giri Manah, dan Villa Kembang Menoreh, 3 km ke wisata Nanggulan Ada Swantari Villa, Teraloka, Ampirono, Dadap Sumilir, Iwak Kalen, 6 km ke Kota Sleman, 20 km ke Borobudur, Malioboro, dan Tugu Yogyakarta, serta 30 km ke Bandara Yogyakarta"
-  },
-
-  {
-    judul: "Tanah 1715m² Harga 8.5 Miliar Tepat Berada Di Bawah Bukit Bintang & Dekat HeHa Sky View",
-    lokasi: "Srimartani, Piyungan, Kabupaten Bantul, Daerah Istimewa Yogyakarta",
-    mdpl: "104-126",
-    harga: "Rp 8.500.000.000,-",
-    thumbnail: "DL-316.jpg",
-    video: "https://youtu.be/CCtAt8n0iJY",
-    akses: "Mangku langsung Jalan Raya Nasional/Provinsi (Jl.Jogja-Wonosari)",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Tanah berkontur datar di bagian bawah dan naik berundak/bertingkat landai ke arah bukit di bagian belakang, menyajikan panorama terbuka pemandangan perbukitan serta view lanskap Kota Jogja",
-    prospek: "Sangat potensial untuk tempat usaha komersial seperti cafe/resto tropical garden, komplek villa hijau privat dengan city view, pusat oleh-oleh khas Jogja, hunian slow living, maupun aset investasi capital gain bernilai tinggi di jalur wisata utama",
-    point: "Mangku langsung Jalan Raya Wonosari, persis di bawah kaki Bukit Bintang, pemandangan Kota Jogja, 2 km (5 menit) ke HeHa Sky View, 3,5 km (7 menit) ke The Manglung View, 5 km (7 menit) ke De Mangol Villa & Resto, 4 km (8 menit) ke Bukit Potret & spot piknik hits, 4 km (9 menit) ke Kids Fun Park, 3 km (5 menit) ke pasar tradisional dan pusat fasilitas kesehatan, 15 km (20–30 menit) ke Mall (Ambarrukmo Plaza / Pakuwon Mall Jogja), 15 km (30 menit) ke Pusat Kota Jogja & Tugu Jogja"
   }
+
 
   // Tambahkan data properti berikutnya di Atas Halaman ini.
   // Tanpa Merubah Satu Pun Huruf, Koma atau Titik Bagian Bawah.
