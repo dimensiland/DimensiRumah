@@ -90,7 +90,9 @@ const properties = [
     prospek: "Sangat potensial untuk hunian masa pensiun (slow living) yang terintegrasi dengan bisnis komplek 3 unit villa premium + kolam renang/infinity pool berlatar lembah (potensi tarif sewa Rp 1 Juta – 2,5 Juta/malam dengan proyeksi passive income hingga Rp 25–50 Juta/bulan)",
     point: "Berada di jalur utama menuju Wisata Tumpeng Menoreh & Menoreh Rock Cabin (7 km), 1 km ke Desa Wisata Tinalah, 3–4 km (5 menit) ke Teras Menoreh, Kripala Resto, dan Pasar Dekso, 7 km (10 menit) ke Perbatasan Sleman / Pasar Minggir, 15 menit ke kawasan ekosistem wisata Nanggulan (Mahaloka Paradise, Geblek Pari, Giri Manah, Niskala Lodge, Kembang Resort Menoreh, Suwantari Villa, dan Jalur Luna Maya), Sekitar 25 km (45 menit) ke Malioboro & Pusat Kota Jogja, Sekitar 35 km (1 jam) ke Bandara Internasional Yogyakarta (YIA)"
   },
-   
+     // Batas List Tayang Bulan Desember_____________________________________________________________________
+  // Batas List Yang Sudah Update Tayang Youtube_____________________________________________________________
+  // By. Choky Pinky_________________________________________________________________________________________
    {
     judul: "Hanya 325 Juta! Luas 947m² Dekat Geblek Pari dengan Golden View Gunung Merapi & City Light Jogja",
     lokasi: "Banjarasri (Banjar Arum), Kalibawang, Kulon Progo, Yogyakarta",
