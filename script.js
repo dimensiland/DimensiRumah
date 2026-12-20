@@ -2,6 +2,21 @@
 const properties = [
 
        {
+    judul: "Tanah Luas 1075m² SHM Pekarangan Hanya 325Juta Ada Mata Air & Aliran Sungai Dengan View Sawah!!",
+    lokasi: "Duwet, Banjarharjo, Kecamatan Kalibawang, Kabupaten Kulon Progo",
+    mdpl: "151-160",
+    harga: "Rp 325.000.000 Nett,-",
+    thumbnail: "DL-313.jpg",
+    video: "https://youtu.be/sgT_YirB-2M",
+    akses: "Jalan lingkungan selebar 4 meter, berjarak 20–30 meter dari jalan aspal desa",
+    air: "Tersedia",
+    listrik: "PLN Tersedia",
+    kondisi: "Tanah berundak landai alami dengan area atas datar yang luas cukup untuk rumah owner + area parkir luas",
+    prospek: "Sangat ideal untuk hunian masa pensiun (slow living), rumah kebun keluarga, maupun bisnis 2 unit villa sewa bernuansa alam pedesaan lengkap dengan kolam renang/infinity pool, serta aset investasi capital gain menjelang beroperasinya jalan tol",
+    point: "Memiliki sumber mata air alami aktif di lokasi dan nempel aliran sungai jernih, Memiliki 2 muka akses jalan dengan view pemandangan sawah terasering tanpa halangan, 2–3 km dari rencana Gerbang/Exit Tol Banyurejo (Tempel Sleman / Tol Jogja–Bawen), 1 km ke Fasilitas Kesehatan (Klinik & Rumah Sakit), 3 km ke Warung Murakabi & Pasar Balangan, 4 km ke Wisata Religi Gua Maria Sendangsono, 5 km ke Kuliner Mang Engking Pusat Minggir, Sekitar 13–15 km (15 menit) ke Candi Borobudur, Sekitar 17 km (45 menit) ke Pusat Kota Jogja / Malioboro, Sekitar 40 km (1 jam) ke Bandara Internasional Yogyakarta (YIA)"
+  },
+       
+       {
     judul: "Tanah Murah 700m² View Sawah & Gunung Menoreh di Sleman | Dekat Mang Engking & Pintu Tol",
     lokasi: "Plumbon, Sendangsari, Minggir, Sleman Barat, D.I. Yogyakarta",
     mdpl: "110 - 130",
@@ -599,21 +614,6 @@ const properties = [
     kondisi: "Tanah berada di atas jalan (bagian depan sudah ditalut kokoh), akses masuk mobil sudah tersedia. Kontur bertingkat/nge-trap alami yang nyaman dan cenderung datar di bagian atas",
     prospek: "Sangat ideal untuk hunian masa pensiun (slow living), rumah peristirahatan kedua (second home) berkonsep villa tropis/joglo/limasan maupun rumah ala Eropa modern kebun buah produktif (durian & alpukat), serta investasi aset land banking di jalur wisata berkembang",
     point: "Seluruh KTP WNI bisa balik nama, Bagian depan sudah bertalut kokoh dan terdapat akses masuk mobil, View istimewa 360 derajat perbukitan Menoreh dengan suasana kabut alami yang dingin, 1 km ke Menoreh Rock Cabin (glamping campervan & air terjun), 2 km ke Pasar Plono, 4 km ke Destinasi Wisata Hits Tumpeng Menoreh & Kebun Teh Nglinggo, Dekat dengan fasilitas umum seperti Puskesmas Samigaluh"
-  },
-
-  {
-    judul: "Tanah Luas 1075m² SHM Pekarangan Hanya 325Juta Ada Mata Air & Aliran Sungai Dengan View Sawah!!",
-    lokasi: "Duwet, Banjarharjo, Kecamatan Kalibawang, Kabupaten Kulon Progo",
-    mdpl: "151-160",
-    harga: "Rp 325.000.000 Nett,-",
-    thumbnail: "DL-313.jpg",
-    video: "https://youtu.be/sgT_YirB-2M",
-    akses: "Jalan lingkungan selebar 4 meter, berjarak 20–30 meter dari jalan aspal desa",
-    air: "Tersedia",
-    listrik: "PLN Tersedia",
-    kondisi: "Tanah berundak landai alami dengan area atas datar yang luas cukup untuk rumah owner + area parkir luas",
-    prospek: "Sangat ideal untuk hunian masa pensiun (slow living), rumah kebun keluarga, maupun bisnis 2 unit villa sewa bernuansa alam pedesaan lengkap dengan kolam renang/infinity pool, serta aset investasi capital gain menjelang beroperasinya jalan tol",
-    point: "Memiliki sumber mata air alami aktif di lokasi dan nempel aliran sungai jernih, Memiliki 2 muka akses jalan dengan view pemandangan sawah terasering tanpa halangan, 2–3 km dari rencana Gerbang/Exit Tol Banyurejo (Tempel Sleman / Tol Jogja–Bawen), 1 km ke Fasilitas Kesehatan (Klinik & Rumah Sakit), 3 km ke Warung Murakabi & Pasar Balangan, 4 km ke Wisata Religi Gua Maria Sendangsono, 5 km ke Kuliner Mang Engking Pusat Minggir, Sekitar 13–15 km (15 menit) ke Candi Borobudur, Sekitar 17 km (45 menit) ke Pusat Kota Jogja / Malioboro, Sekitar 40 km (1 jam) ke Bandara Internasional Yogyakarta (YIA)"
   },
 
   {
