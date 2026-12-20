@@ -666,8 +666,14 @@ const properties = [
     prospek: "Sangat potensial untuk dibangun destinasi ikonik baru seperti Wedding Venue mewah (indoor/outdoor berhawa sejuk alami yang sedang dicari di Jogja), komplek resort/villa eksklusif, cafe & resto berkonsep taman tropis/jungle, agrowisata/avocado farm, maupun pusat retret/meditasi",
     point: "Dari Tugu Jogja lurus ke barat tanpa belok (45 menit / 25 km), Memiliki limpahan air alami dari urat sumber mata air besar di lokasi, Bersebelahan langsung dengan Resto Kopi Puncak, 2 km ke Wisata Dreamland & Gua Kiskendo, 3 km ke Gua Maria Lawangsih, 4 km ke Gelanggang Kalilo, 5 km ke Ekowisata Taman Sungai Mudal, 6 km ke Air Terjun Kembang Soka, 10 km ke Skyline Bumiharjo & Pusat Kota Sleman (30 menit), Sekitar 1 jam ke Bandara Internasional Yogyakarta (YIA)"
   },
+       
 
-   {
+     // Batas List Tayang Bulan Desember________________________________________________________________________________________
+  // Batas List Selain Pak Arif Yang Sudah Update Tayang Youtube________________________________________________________________
+  // By. Choky Pinky____________________________________________________________________________________________________________
+
+
+{
     judul: "Tanah Luas 801m² Hanya 200jt Net! View Lembah & City Light Jogja Cocok Untuk Slow Living!",
     lokasi: "Banjarasri, Kalibawang, Kulon Progo, D.I. Yogyakarta",
     mdpl: "148-158",
@@ -681,13 +687,6 @@ const properties = [
     prospek: "Sangat cocok untuk rumah pensiun, rumah di hari tua, hunian konsep slow living, rumah panggung, berkebun, membuat taman/gazebo, maupun kolam ikan",
     point: "Tepat di depan tanah mengalir Selokan Mataram yang airnya melimpah sepanjang tahun. Lokasi sangat strategis: kurang dari 1 km dari Jalan Dekso, 1,4 km dari Parimboro, 2,7 km dari Resto Unagi, 5,3 km dari Air Terjun Sidoharjo, 10 km dari kawasan wisata Nanggulan (Swantari Villa, Ampirono, Terraloka, Iwak Kalen), 11 km dari Candi Borobudur, 12 km dari Menoreh Rock Cabin, 14 km dari Tumpeng Menoreh, 17 km dari Malioboro & Tugu Yogyakarta, serta 30 km dari Bandara YIA"
   },
-       
-
-     // Batas List Tayang Bulan Desember________________________________________________________________________________________
-  // Batas List Selain Pak Arif Yang Sudah Update Tayang Youtube________________________________________________________________
-  // By. Choky Pinky____________________________________________________________________________________________________________
-
-       
   {
     judul: "Tanah Luas 4108m² Hanya 350rb/m!! Pekarangan Dengan Kebun Duren & Alpukat Subur Dekat Bandara YIA",
     lokasi: "Hargomulyo, Kokap, Kabupaten Kulon Progo",
