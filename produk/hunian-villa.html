@@ -1,1 +1,116 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>List Property | DIMENSI LAND</title><meta name="description" content="Jelajahi pilihan tanah dan kavling untuk hunian, investasi, maupun pengembangan."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"></head><body><nav class="navbar"><div class="container nav-container"><div class="nav-left"><a href="../index.html" aria-label="DIMENSI LAND - Beranda"><img src="../LogoDimensiRumah.jpg" class="nav-logo" alt="Logo PT Dimensi Land"></a></div><div class="nav-menu"><a href="../index.html">Beranda</a><a href="index.html">Katalog</a><a href="../index.html#about">Tentang</a><a href="../index.html#contact">Kontak</a><a href="https://wa.me/6287737447313" class="nav-button">WhatsApp</a></div></div></nav><main class="catalog-page"><div class="container"><div class="catalog-topline"><div><div class="breadcrumb"><a href="../index.html">Beranda</a> / <a href="index.html">Katalog</a> / List Property</div><span class="eyebrow">KATALOG DIMENSI LAND</span><h1 class="catalog-title">List Property</h1><p class="catalog-subtitle">Jelajahi pilihan tanah dan kavling untuk hunian, investasi, maupun pengembangan.</p></div></div><nav class="category-switch" aria-label="Kategori properti"><a href="tanah-kavling.html" class="">List Property</a><a href="hunian-villa.html" class="active">List Property</a></nav><div class="catalog-tools"><input class="catalog-search" id="catalog-search" type="search" placeholder="Cari nama atau lokasi properti..." aria-label="Cari properti"><label class="catalog-sort-label" for="catalog-sort">Urutkan:</label><select class="catalog-sort" id="catalog-sort" aria-label="Urutkan produk"><option value="default">Urutan awal</option><option value="price-asc">Harga termurah</option><option value="price-desc">Harga termahal</option><option value="name-asc">Nama A–Z</option><option value="name-desc">Nama Z–A</option></select><span class="result-count" id="result-count">Memuat katalog...</span></div><div class="product-grid" id="product-grid" data-source="products-hunian-villa.json"></div></div></main><footer class="simple-footer"><div class="container">PT DIMENSI LAND © 2026 · <a href="../index.html">Beranda</a> · <a href="https://wa.me/6287737447313">Hubungi kami</a></div></footer><script src="catalog.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>FLIPER TITIP JUAL | DIMENSI LAND</title>
+
+<meta name="description" content="Jelajahi pilihan properti hunian, villa, dan properti titip jual dari DIMENSI LAND.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="container nav-container">
+
+        <div class="nav-left">
+            <a href="../index.html" aria-label="DIMENSI LAND - Beranda">
+                <img src="../LogoDimensiRumah.jpg" class="nav-logo" alt="Logo PT Dimensi Land">
+            </a>
+        </div>
+
+        <div class="nav-menu">
+            <a href="../index.html">Beranda</a>
+            <a href="index.html">Katalog</a>
+            <a href="../index.html#about">Tentang</a>
+            <a href="../index.html#contact">Kontak</a>
+            <a href="https://wa.me/6287737447313" class="nav-button">WhatsApp</a>
+        </div>
+
+    </div>
+</nav>
+
+<main class="catalog-page">
+    <div class="container">
+
+        <div class="catalog-topline">
+            <div>
+                <div class="breadcrumb">
+                    <a href="../index.html">Beranda</a> /
+                    <a href="index.html">Katalog</a> /
+                    List Property
+                </div>
+
+                <span class="eyebrow">KATALOG DIMENSI LAND</span>
+
+                <h1 class="catalog-title">List Property</h1>
+
+                <p class="catalog-subtitle">
+                    Jelajahi pilihan properti hunian, villa, dan properti titip jual dari DIMENSI LAND.
+                </p>
+            </div>
+        </div>
+
+        <nav class="category-switch" aria-label="Kategori properti">
+            <a href="tanah-kavling.html">List Property</a>
+            <a href="hunian-villa.html" class="active">List Property</a>
+        </nav>
+
+        <div class="catalog-tools">
+
+            <input
+                class="catalog-search"
+                id="catalog-search"
+                type="search"
+                placeholder="Cari nama atau lokasi properti..."
+                aria-label="Cari properti"
+            >
+
+            <label class="catalog-sort-label" for="catalog-sort">
+                Urutkan:
+            </label>
+
+            <select class="catalog-sort" id="catalog-sort" aria-label="Urutkan produk">
+                <option value="default">Urutan awal</option>
+                <option value="price-asc">Harga termurah</option>
+                <option value="price-desc">Harga termahal</option>
+                <option value="name-asc">Nama A–Z</option>
+                <option value="name-desc">Nama Z–A</option>
+            </select>
+
+            <span class="result-count" id="result-count">
+                Memuat katalog...
+            </span>
+
+        </div>
+
+        <div
+            class="product-grid"
+            id="product-grid"
+            data-source="products-fliper-titipjual.json">
+        </div>
+
+    </div>
+</main>
+
+<footer class="simple-footer">
+    <div class="container">
+        PT DIMENSI LAND © 2026 ·
+        <a href="../index.html">Beranda</a> ·
+        <a href="https://wa.me/6287737447313">Hubungi kami</a>
+    </div>
+</footer>
+
+<script src="catalog.js"></script>
+
+</body>
+</html>
