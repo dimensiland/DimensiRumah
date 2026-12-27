@@ -1497,8 +1497,8 @@ body{padding-bottom:76px}
 /* Properti Unggulan versi ringkas */
 .home-block{padding:2.5rem 0}
 #featured{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:.8rem}
-#featured .product-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:.8rem;padding:.7rem;align-items:start}
-#featured .product-image{width:104px;height:104px;aspect-ratio:1;border-radius:8px;overflow:hidden}
+#featured .product-card{display:grid;grid-template-columns:clamp(120px,36%,160px) minmax(0,1fr);gap:.8rem;padding:.7rem;align-items:start}
+#featured .product-image{width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;overflow:hidden}
 #featured .product-image img{width:100%;height:100%;object-fit:cover;font-size:.6rem}
 #featured .product-card-body{padding:0;display:flex;flex-direction:column;gap:.25rem;min-width:0}
 #featured h3{margin:0;font-size:.92rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
