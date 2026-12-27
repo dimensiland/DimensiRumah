@@ -1,4 +1,4 @@
-   /* ==========================================================
+/* ==========================================================
    PT DIMENSI LAND — style.css
    Arah desain: peta kontur / survei lahan. Biru #2f7fd1, navy, navbar putih.
    Foto yang dibutuhkan: images/hero.jpg (lihat daftar foto)
@@ -1493,3 +1493,15 @@ body{padding-bottom:76px}
 .wa-float{width:56px;height:56px;padding:0;display:grid;place-items:center;font-size:.8rem}
 }
 @media(max-width:760px){.navbar .nav-container .nav-left{width:auto;flex:0 0 auto;margin:0;justify-content:flex-start}}
+
+/* Properti Unggulan versi ringkas */
+.home-block{padding:2.5rem 0}
+#featured{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:.8rem}
+#featured .product-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:.8rem;padding:.7rem;align-items:start}
+#featured .product-image{width:104px;height:104px;aspect-ratio:1;border-radius:8px;overflow:hidden}
+#featured .product-image img{width:100%;height:100%;object-fit:cover;font-size:.6rem}
+#featured .product-card-body{padding:0;display:flex;flex-direction:column;gap:.25rem;min-width:0}
+#featured h3{margin:0;font-size:.92rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#featured .product-location{margin:0;font-size:.75rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#featured .product-price{margin:0;font-size:.95rem}
+#featured .btn-detail{align-self:flex-start;flex:0 0 auto;min-height:0;margin:.2rem 0 0;padding:.35rem .8rem;font-size:.8rem}
